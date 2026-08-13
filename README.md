@@ -1,11 +1,53 @@
-<div align="center">
+# 🌐 AI Messenger Translator v0.1
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+AI Messenger — это Android-мессенджер с автоматическим AI-переводом общения между людьми, говорящими на разных языках (включая русский, тайский, английский и др.).
 
-  <h1>Built with AI Studio</h2>
+## 🚀 Основные возможности
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. **Регистрация и Вход**: Аутентификация по Email с выбором родного языка.
+2. **Контакты и Чаты**: Список контактов, быстрый поиск и создание чатов.
+3. **Автоматический AI-перевод сообщений**:
+   - Параллельный показ оригинала и перевода на язык получателя.
+   - Поддержка настроек отображения (Перевод + Оригинал, Только перевод, Только оригинал).
+   - Поддержка контекста диалога (rolling context) для естественного перевода разговорных выражений и сленга.
+4. **Голосовые сообщения**:
+   - Запись, распознавание речи (STT) и автоматический AI-перевод транскрипции.
+5. **Аудио и Видеозвонки с AI Live Subtitles**:
+   - Субтитры с переводом речи собеседника в реальном времени.
+   - Возможность включения/выключения субтитров во время вызова.
+6. **Developer Diagnostics**:
+   - Мониторинг статуса Gemini API, Firebase, WebRTC/LiveKit и задержки AI (Latency).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+---
 
-</div>
+## 🛠 Технологический стек
+
+- **Платформа**: Android (Kotlin, Jetpack Compose, Material Design 3)
+- **Архитектура**: MVVM + Clean Architecture Abstraction Layers (`TranslationProvider`, `SpeechRecognitionProvider`)
+- **AI Engine**: Google Gemini API (через серверный API Gateway)
+- **Асинхронность**: Kotlin Coroutines & StateFlow
+- **Сборка**: Gradle (Kotlin DSL, Version Catalog)
+
+---
+
+## 📦 Как выгрузить проект на GitHub
+
+Для переноса исходников в ваш личный GitHub репозиторий:
+
+1. В верхнем правом углу **AI Studio** нажмите на меню **Settings** (или иконку **Export / GitHub**).
+2. Выберите пункт **Push to GitHub** (или **Export ZIP**).
+3. Авторизуйтесь через свой аккаунт GitHub.
+4. Укажите название репозитория: `ai-messenger-translator`.
+5. Нажмите **Create / Push** — все исходные файлы автоматически будут отправлены в ваш личный репозиторий на GitHub!
+
+---
+
+## 🔨 Сборка проекта локально в Android Studio
+
+1. Клонируйте созданный репозиторий:
+   ```bash
+   git clone https://github.com/ваше-имя-пользователя/ai-messenger-translator.git
+   ```
+2. Откройте папку проекта в **Android Studio (Jellyfish+)**.
+3. Дождитесь синхронизации Gradle.
+4. Запустите проект на эмуляторе или физическом устройстве Android.
