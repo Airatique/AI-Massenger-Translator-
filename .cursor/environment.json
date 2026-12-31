@@ -1,0 +1,8 @@
+{
+  "name": "AI Messenger (Android)",
+  "user": "ubuntu",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "install": "bash .cursor/install.sh"
+}
